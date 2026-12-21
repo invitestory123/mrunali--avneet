@@ -13,28 +13,40 @@ window.WEDDING_DATA = {
   },
   families: {
     bride: {
+      heading: "Bride's Family",
       name: "Mrunali Bhatt",
-      parents: "D/o Mr Manoj Kumar Bhatt and Mrs Sheetal Bhatt",
+      parents: "Parents - Mr Manoj Kumar Bhatt & Mrs Sheetal Bhatt",
       grandparents:
-        "Grand D/o Mr Jagdishchandra Bhatt and Mrs Meenaben Jagdishchandra Bhatt",
-      brother: "Brother: Dhruv Bhatt",
+        "Grandparents - Mr Jagdishchandra Bhatt & Mrs Meenaben Jagdishchandra Bhatt",
+      brother: "Brother - Dhruv Bhatt",
     },
     groom: {
+      heading: "Groom's Family",
       name: "Avneet Gulati",
-      parents: "S/o Mr Arvind Singh Gulati and Mrs Kanwaljeet Kaur Gulati",
+      parents: "Parents - Mr Arvind Singh Gulati & Mrs Kanwaljeet Kaur Gulati",
       grandparents:
-        "Grand S/o Mr Amarjeet S Gulati and Mrs Harbans K Gulati",
-      brother: "Brother: Guronak Singh Gulati",
+        "Grandparents - Mr Amarjeet S Gulati & Mrs Harbans K Gulati",
+      brother: "Brother - Guronak Singh Gulati",
     },
+  },
+  invitationLead:
+    "With the divine blessings of Lord Ganesha, together with their families, cordially invite you to celebrate the wedding of",
+  beautifulBeginning: {
+    title: "A Beautiful Beginning",
+    paragraphs: [
+      "With hearts full of gratitude and joy, we warmly invite you to join us as we celebrate the beginning of our beautiful journey together.",
+      "Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable evening of celebration in the beautiful city of Vadodara.",
+      "Your presence and blessings will make this special occasion even more meaningful.",
+    ],
   },
   dateISO: "2027-01-28T19:00:00+05:30",
   dateLabel: "28 & 29 January 2027",
   timeLabel: "Sangeet · 7:00 PM | Baraat & Main Wedding · 4:30 PM",
   venue: {
-    name: "Laxmi Vilas Palace",
+    name: "Laxmi Vilas Palace, Gate No. 3",
     address: "Vadodara, Gujarat",
-    mapsQuery: "Laxmi Vilas Palace Vadodara",
-    mapsUrl: "https://maps.app.goo.gl/4cVeGU9vG7pqoQpD9",
+    mapsQuery: "Laxmi Vilas Palace Gate No. 3 Vadodara",
+    mapsUrl: "https://maps.app.goo.gl/Hbvoeg6aRLytaiYG6?g_st=iw",
   },
   events: [
     {
@@ -43,7 +55,7 @@ window.WEDDING_DATA = {
       dateLabel: "Thursday, 28 January 2027",
       timeLabel: "7:00 PM",
       venue: "Laxmi Vilas Palace, Gate No. 3, Vadodara",
-      mapsUrl: "https://maps.app.goo.gl/4cVeGU9vG7pqoQpD9",
+      mapsUrl: "https://maps.app.goo.gl/Hbvoeg6aRLytaiYG6?g_st=iw",
       durationHours: 4,
     },
     {
@@ -51,72 +63,43 @@ window.WEDDING_DATA = {
       dateISO: "2027-01-29T16:30:00+05:30",
       dateLabel: "Friday, 29 January 2027",
       timeLabel: "4:30 PM",
-      venue: "Laxmi Vilas Palace, Vadodara",
-      mapsUrl: "https://maps.app.goo.gl/4cVeGU9vG7pqoQpD9",
+      venue: "Laxmi Vilas Palace, Gate No. 3, Vadodara",
+      mapsUrl: "https://maps.app.goo.gl/Hbvoeg6aRLytaiYG6?g_st=iw",
       durationHours: 5,
     },
   ],
   hero: {
-    kicker: "Together with their families",
+    kicker: "",
     eyebrow: "28 & 29 January 2027",
     blessing: "Two hearts, one forever",
   },
+  countdownHeading: "Until the wedding celebrations begin",
   story: {
     title: "The Two of Them",
     subtitle: "With the blessings of their families",
     bride: {
       name: "Mrunali Bhatt",
       role: "The Bride",
-      parents: "D/o Mr Manoj Kumar Bhatt and Mrs Sheetal Bhatt",
+      parents: "Parents - Mr Manoj Kumar Bhatt & Mrs Sheetal Bhatt",
       grandparents:
-        "Grand D/o Mr Jagdishchandra Bhatt and Mrs Meenaben Jagdishchandra Bhatt",
-      brother: "Brother: Dhruv Bhatt",
+        "Grandparents - Mr Jagdishchandra Bhatt & Mrs Meenaben Jagdishchandra Bhatt",
+      brother: "Brother - Dhruv Bhatt",
     },
     groom: {
       name: "Avneet Gulati",
       role: "The Groom",
-      parents: "S/o Mr Arvind Singh Gulati and Mrs Kanwaljeet Kaur Gulati",
+      parents: "Parents - Mr Arvind Singh Gulati & Mrs Kanwaljeet Kaur Gulati",
       grandparents:
-        "Grand S/o Mr Amarjeet S Gulati and Mrs Harbans K Gulati",
-      brother: "Brother: Guronak Singh Gulati",
+        "Grandparents - Mr Amarjeet S Gulati & Mrs Harbans K Gulati",
+      brother: "Brother - Guronak Singh Gulati",
     },
   },
-  storyHeading: {
-    eyebrow: "Chapter Three",
-    title: "How It Happened",
-    note: "Four chapters. One forever.",
-    closing: "The story continues…",
-  },
-  chapters: [
-    {
-      no: "I",
-      title: "A Little Act of Kindness",
-      when: "APRIL 2022",
-      text: "It began with a helping hand on a new beginning. A simple gesture turned into conversations, shared laughter, and an unexpected friendship. What neither knew then was that this chance encounter would become the beginning of a beautiful love story.",
-    },
-    {
-      no: "II",
-      title: "A Thousand Miles Together",
-      when: "2022 — 2024",
-      text: "From their first date at Point Pelee to spontaneous road trips, new cities, and their first flight together, every adventure brought them closer. Somewhere between the long drives, shared dreams, and everyday moments, they became each other's favourite place to be.",
-    },
-    {
-      no: "III",
-      title: "A Promise in the Winter",
-      when: "JANUARY 2026",
-      text: "On a freezing winter evening, with temperatures at minus thirty, a little red surprise awaited by the riverside. He got down on one knee and asked her to be his forever. With a smile and a heartfelt yes, she made the moment unforgettable. And just like that, their forever had a promise.",
-    },
-    {
-      no: "IV",
-      title: "And Now, You",
-      when: "JANUARY 2027",
-      text: "From one shared dream to a lifetime of new adventures, their story has always been about love, friendship, and family. Now, amidst the grandeur of a palace and surrounded by the people who matter most, Avneet and Mrunali invite you to celebrate the next beautiful chapter of their forever.",
-    },
-  ],
-  footer: {
-    line1: "Come early. Stay late.",
-    line2: "Celebrate with us.",
-    signoff: "With all our love, Mrunali & Avneet",
+  closing: {
+    eyebrow: "With all our hearts",
+    title: "Your presence is our present",
+    text: "Your love, blessings, and presence at our celebration are the greatest gifts we could ever ask for.",
+    tagline: "Two hearts, one beautiful journey.",
+    wish: "We can't wait to celebrate with you.",
   },
   audio: {
     src: "./editable/assets/bgm.mp3",
