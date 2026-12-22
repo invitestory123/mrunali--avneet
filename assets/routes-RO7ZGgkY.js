@@ -16,40 +16,80 @@ function ScenePhoto({src:src,alt:alt,onOpen:onOpen,aspect:aspect=`4 / 3`,maxW:ma
   return (0,X.jsx)(`div`,{style:{padding:`1.5rem 1.25rem`,background:`#fdf8ef`},children:(0,X.jsx)($,{children:(0,X.jsx)(Z.button,{type:`button`,onClick:()=>onOpen({src,alt}),whileHover:{y:-4},whileTap:{scale:.985},style:{display:`block`,width:`100%`,maxWidth:maxW,margin:`0 auto`,padding:`0.55rem`,borderRadius:`1.6rem`,background:`#ffffff`,border:`1px solid rgba(201,166,107,0.55)`,boxShadow:`0 18px 40px -24px rgba(58,37,32,0.32)`,cursor:`pointer`},children:(0,X.jsx)(`div`,{style:{overflow:`hidden`,borderRadius:`1.2rem`},children:(0,X.jsx)(`img`,{src,alt,loading:`lazy`,style:{width:`100%`,aspectRatio:aspect,objectFit:`cover`,display:`block`}})})})})});
 }
 
+function GaneshaDivider(){
+  return (0,X.jsxs)(`div`,{className:`flex items-center justify-center`,style:{gap:`0.65rem`,margin:`0.55rem auto 0.7rem`,width:`100%`,maxWidth:`19rem`},children:[
+    (0,X.jsx)(`span`,{style:{flex:1,height:`1px`,background:`linear-gradient(90deg, transparent, #b38941)`}}),
+    (0,X.jsxs)(`svg`,{"aria-hidden":!0,viewBox:`0 0 40 40`,width:34,height:34,fill:`none`,stroke:`#a67a2e`,strokeWidth:`1.6`,strokeLinecap:`round`,strokeLinejoin:`round`,children:[
+      (0,X.jsx)(`path`,{d:`M20 5c-2.5 2-4 3.5-4 5.2h8c0-1.7-1.5-3.2-4-5.2z`}),
+      (0,X.jsx)(`path`,{d:`M16 11.5h8`}),
+      (0,X.jsx)(`path`,{d:`M14.5 14c-3.8-.6-7.2 1.8-7.5 5.4-.3 3.2 2 5.9 5.3 5.9 1.6 0 2.9-.7 3.7-1.8`}),
+      (0,X.jsx)(`path`,{d:`M25.5 14c3.8-.6 7.2 1.8 7.5 5.4.3 3.2-2 5.9-5.3 5.9-1.6 0-2.9-.7-3.7-1.8`}),
+      (0,X.jsx)(`path`,{d:`M16.2 14.5c2.2-1 5.4-1 7.6 0 .8 2.8.8 5.2-.6 7.2-1.1 1.6-2 3.1-1.9 5.5.1 2.2-1 4.1-2.8 4.9-1.6.7-3.3.1-3.8-1.3-.3-.9.2-1.8 1-2.1`}),
+      (0,X.jsx)(`path`,{d:`M20 15.2v2.2`})
+    ]}),
+    (0,X.jsx)(`span`,{style:{flex:1,height:`1px`,background:`linear-gradient(90deg, #b38941, transparent)`}})
+  ]});
+}
+
+function LotusDivider(){
+  return (0,X.jsxs)(`div`,{className:`flex items-center justify-center`,style:{gap:`0.65rem`,margin:`0.7rem auto 0.55rem`,width:`100%`,maxWidth:`19rem`},children:[
+    (0,X.jsx)(`span`,{style:{flex:1,height:`1px`,background:`linear-gradient(90deg, transparent, #b38941)`}}),
+    (0,X.jsxs)(`svg`,{"aria-hidden":!0,viewBox:`0 0 48 22`,width:42,height:20,fill:`none`,stroke:`#a67a2e`,strokeWidth:`1.35`,strokeLinecap:`round`,strokeLinejoin:`round`,children:[
+      (0,X.jsx)(`path`,{d:`M24 3c-2.6 4.2-3 9.2 0 13.5 3-4.3 2.6-9.3 0-13.5z`}),
+      (0,X.jsx)(`path`,{d:`M24 16.5c-4.4-1.2-7.8-4.4-8.5-9.2 4.1.9 7.1 3.7 8.5 9.2z`}),
+      (0,X.jsx)(`path`,{d:`M24 16.5c4.4-1.2 7.8-4.4 8.5-9.2-4.1.9-7.1 3.7-8.5 9.2z`}),
+      (0,X.jsx)(`path`,{d:`M24 16.8c-5.8.2-11-1.3-14.2-4.7 4.4-.6 9.1.7 14.2 4.7z`}),
+      (0,X.jsx)(`path`,{d:`M24 16.8c5.8.2 11-1.3 14.2-4.7-4.4-.6-9.1.7-14.2 4.7z`})
+    ]}),
+    (0,X.jsx)(`span`,{style:{flex:1,height:`1px`,background:`linear-gradient(90deg, #b38941, transparent)`}})
+  ]});
+}
+
+function ScallopDateBadge({label:label}){
+  return (0,X.jsxs)(Z.a,{href:`#details`,initial:{opacity:0,y:12},animate:{opacity:1,y:0},transition:{duration:.9,delay:1.1},whileHover:{scale:1.03},whileTap:{scale:.97},className:`relative inline-flex items-center justify-center`,style:{marginTop:`1rem`,width:`18.5rem`,maxWidth:`90vw`,height:`3.35rem`,textDecoration:`none`},children:[
+    (0,X.jsxs)(`svg`,{"aria-hidden":!0,viewBox:`0 0 320 58`,preserveAspectRatio:`none`,className:`absolute inset-0 h-full w-full`,style:{filter:`drop-shadow(0 8px 20px rgba(92,26,36,0.12))`},children:[
+      (0,X.jsx)(`path`,{d:`M32 3 H288 C293 12 302 15 316 18 V40 C302 43 293 46 288 55 H32 C27 46 18 43 4 40 V18 C18 15 27 12 32 3 Z`,fill:`rgba(253,248,239,0.92)`,stroke:`#b38941`,strokeWidth:`1.6`}),
+      (0,X.jsx)(`path`,{d:`M36 8 H284 C289 15 297 18 310 21 V37 C297 40 289 43 284 50 H36 C31 43 23 40 10 37 V21 C23 18 31 15 36 8 Z`,fill:`none`,stroke:`rgba(179,137,65,0.6)`,strokeWidth:`0.9`})
+    ]}),
+    (0,X.jsx)(`span`,{className:`relative font-sans uppercase`,style:{fontSize:`0.78rem`,fontWeight:600,letterSpacing:`0.2em`,color:`#4a2326`},children:label})
+  ]});
+}
+
 function Dd(){
-  let e=nd(),{scrollY:t}=Yu(),n=$u(t,[0,900],[0,e?0:150]),r=$u(t,[0,900],[0,e?0:65]),i=$u(t,[0,600],[0,e?0:-40]),a=$u(t,[0,650],[1,0]);
+  let e=nd(),{scrollY:t}=Yu(),n=$u(t,[0,900],[0,e?0:140]),r=$u(t,[0,900],[0,e?0:55]),i=$u(t,[0,650],[0,e?0:-32]),a=$u(t,[0,720],[1,0]);
   let f=o.families||{bride:{name:o.couple.brideFull||o.couple.bride},groom:{name:o.couple.groomFull||o.couple.groom}};
-  let lead=o.invitationLead||`With the divine blessings of Lord Ganesha, together with their families, cordially invite you to celebrate the wedding of`;
-  let halo=`0 1px 18px rgba(253,248,239,0.95), 0 0 34px rgba(253,248,239,0.85)`;
+  let halo=`0 1px 16px rgba(253,248,239,0.9), 0 0 28px rgba(253,248,239,0.75)`;
   return (0,X.jsxs)(`section`,{className:`relative w-full overflow-hidden flex flex-col`,style:{minHeight:`100svh`,background:`#fdf8ef`},children:[
-    (0,X.jsx)(Z.div,{className:`absolute inset-0`,style:{y:n,scale:1.06},children:(0,X.jsx)(`img`,{src:Td,alt:`Watercolour illustration of a sandstone palace beneath a blush dawn sky`,width:1024,height:1536,className:`h-full w-full object-cover object-bottom`})}),
-    (0,X.jsx)(`div`,{"aria-hidden":!0,className:`absolute inset-0`,style:{background:`linear-gradient(180deg, rgba(253,248,239,0.52) 0%, rgba(253,248,239,0.34) 44%, rgba(253,248,239,0.16) 72%, rgba(253,248,239,0.72) 100%)`}}),
-    (0,X.jsx)(`div`,{"aria-hidden":!0,className:`pointer-events-none absolute inset-0`,style:{background:`radial-gradient(ellipse 78% 48% at 50% 38%, rgba(253,248,239,0.58) 0%, rgba(253,248,239,0.22) 55%, transparent 100%)`}}),
-    (0,X.jsx)(Cd,{count:8,travel:1.1}),
+    (0,X.jsx)(Z.div,{className:`absolute inset-0`,style:{y:n,scale:1.05},children:(0,X.jsx)(`img`,{src:Td,alt:`Watercolour illustration of a sandstone palace beneath a blush dawn sky`,width:1024,height:1536,className:`h-full w-full object-cover object-bottom`})}),
+    (0,X.jsx)(`div`,{"aria-hidden":!0,className:`absolute inset-0`,style:{background:`linear-gradient(180deg, rgba(252,226,225,0.42) 0%, rgba(253,242,235,0.48) 38%, rgba(253,248,239,0.18) 68%, rgba(253,248,239,0.45) 100%)`}}),
     (0,X.jsx)(wd,{count:10}),
-    (0,X.jsx)(Z.img,{src:Ed,alt:``,"aria-hidden":!0,width:957,height:715,className:`pointer-events-none absolute -top-6 -left-16 w-52 opacity-90 sm:w-72 md:w-80`,style:{y:r},animate:e?{}:{rotate:[0,1.4,-1,0]},transition:{duration:12,repeat:1/0,ease:`easeInOut`}}),
-    (0,X.jsx)(Z.img,{src:Ed,alt:``,"aria-hidden":!0,width:957,height:715,className:`pointer-events-none absolute -right-20 w-48 scale-x-[-1] opacity-85 sm:w-64 md:w-72`,style:{y:r,bottom:`5rem`},animate:e?{}:{rotate:[0,-1.4,1,0]},transition:{duration:14,repeat:1/0,ease:`easeInOut`}}),
-    (0,X.jsxs)(Z.div,{className:`relative z-10 flex flex-1 flex-col items-center justify-center px-6 text-center`,style:{y:i,opacity:a,paddingTop:`5.5rem`,paddingBottom:`3.5rem`},children:[
-      (0,X.jsx)(Z.p,{initial:{opacity:0,y:14},animate:{opacity:1,y:0},transition:{duration:1.1,delay:.2,ease:[.22,1,.36,1]},className:`inv-serif`,style:{maxWidth:`27rem`,fontSize:`clamp(1.1rem, 3.8vw, 1.32rem)`,lineHeight:1.55,fontStyle:`italic`,color:`#3e2520`,textShadow:halo},children:lead}),
-      (0,X.jsxs)(Z.div,{initial:{opacity:0,y:18,filter:`blur(4px)`},animate:{opacity:1,y:0,filter:`blur(0px)`},transition:{duration:1.3,delay:.45,ease:[.22,1,.36,1]},style:{marginTop:`1.75rem`},children:[
-        (0,X.jsx)(`h1`,{className:`font-display`,style:{fontSize:`clamp(2.35rem, 9.5vw, 4rem)`,lineHeight:1.08,color:`#5c1a24`,letterSpacing:`0.015em`,textShadow:halo},children:f.bride.name}),
-        (0,X.jsxs)(`div`,{className:`flex items-center justify-center gap-3`,style:{margin:`0.55rem 0`},children:[
-          (0,X.jsx)(`span`,{style:{height:`1px`,width:`2.75rem`,background:`linear-gradient(90deg, transparent, #a9803f)`}}),
-          (0,X.jsx)(`span`,{className:`inv-script`,style:{fontSize:`clamp(2.2rem, 8vw, 3rem)`,color:`#9e7330`,lineHeight:1,textShadow:halo},children:`&`}),
-          (0,X.jsx)(`span`,{style:{height:`1px`,width:`2.75rem`,background:`linear-gradient(90deg, #a9803f, transparent)`}})
-        ]}),
-        (0,X.jsx)(`p`,{className:`font-display`,style:{fontSize:`clamp(2.35rem, 9.5vw, 4rem)`,lineHeight:1.08,color:`#5c1a24`,letterSpacing:`0.015em`,textShadow:halo},children:f.groom.name})
+    (0,X.jsx)(Z.img,{src:Ed,alt:``,"aria-hidden":!0,width:957,height:715,className:`pointer-events-none absolute -top-6 -left-16 w-52 opacity-95 sm:w-72 md:w-80`,style:{y:r},animate:e?{}:{rotate:[0,1.4,-1,0]},transition:{duration:12,repeat:1/0,ease:`easeInOut`}}),
+    (0,X.jsx)(Z.img,{src:Ed,alt:``,"aria-hidden":!0,width:957,height:715,className:`pointer-events-none absolute -right-20 w-48 scale-x-[-1] opacity-90 sm:w-64 md:w-72`,style:{y:r,bottom:`5rem`},animate:e?{}:{rotate:[0,-1.4,1,0]},transition:{duration:14,repeat:1/0,ease:`easeInOut`}}),
+    (0,X.jsxs)(Z.div,{className:`relative z-10 flex flex-1 flex-col items-center px-6 text-center`,style:{y:i,opacity:a,justifyContent:`flex-start`,paddingTop:`clamp(4.5rem, 13svh, 7rem)`,paddingBottom:`clamp(9rem, 23svh, 15rem)`},children:[
+      (0,X.jsxs)(Z.div,{initial:{opacity:0,y:12},animate:{opacity:1,y:0},transition:{duration:1,delay:.15,ease:[.22,1,.36,1]},children:[
+        (0,X.jsx)(`p`,{className:`inv-serif`,style:{fontSize:`clamp(1.18rem, 4.2vw, 1.45rem)`,lineHeight:1.3,fontStyle:`italic`,color:`#5c1020`,textShadow:halo},children:`With the divine blessings of`}),
+        (0,X.jsx)(`p`,{className:`inv-serif`,style:{fontSize:`clamp(2rem, 7.6vw, 2.85rem)`,lineHeight:1.12,fontStyle:`italic`,color:`#5c1020`,textShadow:halo,marginTop:`0.1rem`},children:`Lord Ganesha`})
       ]}),
-      (0,X.jsx)(Z.div,{initial:{opacity:0,scaleX:.4},animate:{opacity:1,scaleX:1},transition:{duration:1.1,delay:.85},style:{marginTop:`1.5rem`,height:`1px`,width:`8.5rem`,background:`linear-gradient(90deg, transparent, #b0853a, transparent)`}}),
-      (0,X.jsx)(Z.p,{initial:{opacity:0},animate:{opacity:1},transition:{duration:1.1,delay:1},className:`inv-script`,style:{marginTop:`0.95rem`,fontSize:`clamp(1.75rem, 6vw, 2.25rem)`,color:`#5c1a24`,textShadow:halo},children:o.hero.blessing}),
-      (0,X.jsx)(Z.a,{href:`#details`,initial:{opacity:0,y:12},animate:{opacity:1,y:0},transition:{duration:.9,delay:1.15},whileHover:{scale:1.04},whileTap:{scale:.97},className:`font-sans uppercase`,style:{marginTop:`1.35rem`,padding:`0.78rem 2rem`,borderRadius:`9999px`,background:`rgba(253,248,239,0.92)`,color:`#5c1a24`,fontSize:`0.7rem`,fontWeight:600,letterSpacing:`0.24em`,border:`1px solid #b89150`,boxShadow:`0 10px 28px -12px rgba(58,37,32,0.32)`,textDecoration:`none`},children:o.hero.eyebrow}),
-      (0,X.jsx)(Z.div,{style:{marginTop:`1.65rem`,color:`#5c1a24`,opacity:0.75},animate:e?{}:{y:[0,7,0]},transition:{duration:2.6,repeat:1/0,ease:`easeInOut`},children:(0,X.jsx)(hd,{size:22})})
+      (0,X.jsx)(Z.div,{initial:{opacity:0,scaleX:.5},animate:{opacity:1,scaleX:1},transition:{duration:.9,delay:.3},style:{width:`100%`},children:(0,X.jsx)(GaneshaDivider,{})}),
+      (0,X.jsxs)(Z.p,{initial:{opacity:0,y:10},animate:{opacity:1,y:0},transition:{duration:.95,delay:.4},className:`inv-serif`,style:{fontSize:`clamp(1.18rem, 4.1vw, 1.45rem)`,lineHeight:1.38,fontStyle:`italic`,color:`#5c1020`,textShadow:halo,maxWidth:`21rem`},children:[`Together with their families,`,(0,X.jsx)(`br`,{}),`cordially invite you to celebrate`,(0,X.jsx)(`br`,{}),`the wedding of`]}),
+      (0,X.jsxs)(Z.div,{initial:{opacity:0,y:16,filter:`blur(4px)`},animate:{opacity:1,y:0,filter:`blur(0px)`},transition:{duration:1.2,delay:.55,ease:[.22,1,.36,1]},style:{marginTop:`0.95rem`,width:`100%`},children:[
+        (0,X.jsx)(`h1`,{className:`font-display`,style:{fontSize:`clamp(2.4rem, 9.8vw, 4rem)`,lineHeight:1.08,color:`#5c1020`,textShadow:halo},children:f.bride.name}),
+        (0,X.jsxs)(`div`,{className:`flex items-center justify-center`,style:{gap:`0.75rem`,margin:`0.35rem auto`,maxWidth:`16rem`},children:[
+          (0,X.jsx)(`span`,{style:{flex:1,height:`1px`,background:`linear-gradient(90deg, transparent, #b38941)`}}),
+          (0,X.jsx)(`span`,{className:`inv-script`,style:{fontSize:`clamp(2.25rem, 8.2vw, 3rem)`,color:`#a67a2e`,lineHeight:1,textShadow:halo},children:`&`}),
+          (0,X.jsx)(`span`,{style:{flex:1,height:`1px`,background:`linear-gradient(90deg, #b38941, transparent)`}})
+        ]}),
+        (0,X.jsx)(`p`,{className:`font-display`,style:{fontSize:`clamp(2.4rem, 9.8vw, 4rem)`,lineHeight:1.08,color:`#5c1020`,textShadow:halo},children:f.groom.name})
+      ]}),
+      (0,X.jsx)(Z.div,{initial:{opacity:0,scaleX:.5},animate:{opacity:1,scaleX:1},transition:{duration:.9,delay:.85},style:{width:`100%`},children:(0,X.jsx)(LotusDivider,{})}),
+      (0,X.jsx)(Z.p,{initial:{opacity:0},animate:{opacity:1},transition:{duration:1,delay:.95},className:`inv-script`,style:{fontSize:`clamp(2.05rem, 7.6vw, 2.85rem)`,color:`#5c1020`,textShadow:halo,lineHeight:1.2},children:o.hero.blessing}),
+      (0,X.jsx)(ScallopDateBadge,{label:o.hero.eyebrow})
     ]})
   ]});
 }
 
 function BeautifulBeginning(){
-  let bb=o.beautifulBeginning||{title:`A Beautiful Beginning`,paragraphs:[`With hearts full of gratitude and joy, we warmly invite you to join us as we celebrate the beginning of our beautiful journey together.`,`Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable evening of celebration in the beautiful city of Vadodara.`,`Your presence and blessings will make this special occasion even more meaningful.`]};
+  let bb=o.beautifulBeginning||{title:`A Beautiful Beginning`,paragraphs:[`With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the wedding of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.`,`Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable celebration in the beautiful city of Vadodara.`,`Your presence and blessings will make this special occasion even more meaningful to our family.`]};
   return (0,X.jsx)(`section`,{style:{padding:`2.25rem 1.25rem`,background:`linear-gradient(180deg, #fdf8ef 0%, #f6ebdb 50%, #fdf8ef 100%)`},children:(0,X.jsx)($,{children:(0,X.jsxs)(`div`,{style:{maxWidth:`34rem`,margin:`0 auto`,padding:`2.5rem 1.6rem`,textAlign:`center`,background:`#f6ebdb`,borderRadius:`1.6rem`,border:`1px solid rgba(201,166,107,0.55)`,boxShadow:`0 18px 44px -26px rgba(90,18,32,0.22)`},children:[
     (0,X.jsx)(`h2`,{className:`inv-script`,style:{fontSize:`clamp(2.3rem, 8vw, 3.2rem)`,color:`#6b1020`,marginBottom:`1rem`},children:bb.title}),
     bb.paragraphs.map((p,idx)=>(0,X.jsx)(`p`,{className:`inv-serif`,style:{fontSize:`1.15rem`,lineHeight:1.65,color:`#4a3028`,marginTop:idx===0?`0.25rem`:`1rem`,maxWidth:`28rem`,marginLeft:`auto`,marginRight:`auto`},children:p},idx)),
@@ -78,17 +118,17 @@ function FamilyBox({heading:h,parents:p,grandparents:g,brother:b,delay:d=0}){
 
 function Pd({onOpen:onOpen}){
   let {story:e}=o,f=o.families||{bride:e.bride,groom:e.groom};
-  return (0,X.jsx)(`section`,{style:{padding:`1.75rem 1.25rem 2.75rem`,background:`#fdf8ef`},children:(0,X.jsxs)(`div`,{style:{maxWidth:`62rem`,margin:`0 auto`},children:[
-    (0,X.jsxs)(`div`,{className:`inv-triptych`,children:[
+  return (0,X.jsx)(`section`,{style:{padding:`1.75rem 1.25rem 2.75rem`,background:`#fdf8ef`},children:(0,X.jsx)(`div`,{style:{maxWidth:`64rem`,margin:`0 auto`},children:(0,X.jsxs)(`div`,{className:`inv-triptych`,style:{alignItems:`center`},children:[
+    (0,X.jsxs)(`div`,{style:{display:`flex`,flexDirection:`column`,gap:`1.15rem`},children:[
       (0,X.jsx)(PortraitCard,{src:jd,alt:`Watercolour portrait of Mrunali Bhatt in a blush and gold saree`,name:e.bride.name,role:e.bride.role}),
-      (0,X.jsx)($,{delay:0.06,children:(0,X.jsx)(Z.button,{type:`button`,onClick:()=>onOpen&&onOpen({src:Jd,alt:`Two joined hands, one painted with henna`}),whileHover:{y:-4},whileTap:{scale:.985},style:{display:`block`,width:`100%`,maxWidth:`22rem`,margin:`0 auto`,padding:`0.5rem`,borderRadius:`1.5rem`,background:`#ffffff`,border:`1px solid rgba(201,166,107,0.55)`,boxShadow:`0 16px 36px -22px rgba(58,37,32,0.28)`,cursor:`pointer`},children:(0,X.jsx)(`div`,{style:{overflow:`hidden`,borderRadius:`1.15rem`},children:(0,X.jsx)(`img`,{src:Jd,alt:`Two joined hands, one painted with henna`,loading:`lazy`,style:{width:`100%`,aspectRatio:`4 / 3`,objectFit:`cover`,display:`block`}})})})}),
-      (0,X.jsx)(PortraitCard,{src:Md,alt:`Watercolour portrait of Avneet Gulati in an ivory sherwani and turban`,name:e.groom.name,role:e.groom.role,flip:!0})
+      (0,X.jsx)(FamilyBox,{heading:(f.bride&&f.bride.heading)||`Bride's Family`,parents:f.bride.parents,grandparents:f.bride.grandparents,brother:f.bride.brother,delay:0.04})
     ]}),
-    (0,X.jsxs)(`div`,{className:`grid sm:grid-cols-2`,style:{gap:`1.25rem`,marginTop:`1.85rem`,maxWidth:`52rem`,marginLeft:`auto`,marginRight:`auto`},children:[
-      (0,X.jsx)(FamilyBox,{heading:(f.bride&&f.bride.heading)||`Bride's Family`,parents:f.bride.parents,grandparents:f.bride.grandparents,brother:f.bride.brother,delay:0}),
+    (0,X.jsx)($,{delay:0.06,children:(0,X.jsx)(Z.button,{type:`button`,onClick:()=>onOpen&&onOpen({src:Jd,alt:`Two joined hands, one painted with henna`}),whileHover:{y:-4},whileTap:{scale:.985},style:{display:`block`,width:`100%`,maxWidth:`22rem`,margin:`0 auto`,padding:`0.5rem`,borderRadius:`1.5rem`,background:`#ffffff`,border:`1px solid rgba(201,166,107,0.55)`,boxShadow:`0 16px 36px -22px rgba(58,37,32,0.28)`,cursor:`pointer`},children:(0,X.jsx)(`div`,{style:{overflow:`hidden`,borderRadius:`1.15rem`},children:(0,X.jsx)(`img`,{src:Jd,alt:`Two joined hands, one painted with henna`,loading:`lazy`,style:{width:`100%`,aspectRatio:`4 / 3`,objectFit:`cover`,display:`block`}})})})}),
+    (0,X.jsxs)(`div`,{style:{display:`flex`,flexDirection:`column`,gap:`1.15rem`},children:[
+      (0,X.jsx)(PortraitCard,{src:Md,alt:`Watercolour portrait of Avneet Gulati in an ivory sherwani and turban`,name:e.groom.name,role:e.groom.role,flip:!0}),
       (0,X.jsx)(FamilyBox,{heading:(f.groom&&f.groom.heading)||`Groom's Family`,parents:f.groom.parents,grandparents:f.groom.grandparents,brother:f.groom.brother,delay:0.08})
     ]})
-  ]})});
+  ]})})});
 }
 
 function Fd(e){let t=Math.max(0,e-Date.now());return{days:Math.floor(t/864e5),hours:Math.floor(t/36e5%24),minutes:Math.floor(t/6e4%60),seconds:Math.floor(t/1e3%60)}}
@@ -157,13 +197,21 @@ function Hd(){
   ]})});
 }
 
+var wishList=[`May your evenings always be unhurried.`,`May the tea be hot and the arguments short.`,`May you keep choosing each other.`,`May your house be loud with the right people.`,`May the monsoon always find you together.`];
+
 function nf(){
+  let [wishes,setWishes]=(0,s.useState)([]);
+  let lanternSrc=_wi.lantern||`editable/assets/lantern.png`;
   let cl=o.closing||{eyebrow:`With all our hearts`,title:`Your presence is our present`,text:`Your love, blessings, and presence at our celebration are the greatest gifts we could ever ask for.`,tagline:`Two hearts, one beautiful journey.`,wish:`We can't wait to celebrate with you.`};
-  return (0,X.jsxs)(`footer`,{className:`relative overflow-hidden`,style:{background:`#fdf8ef`,paddingTop:`1rem`,paddingBottom:`3.25rem`},children:[
-    (0,X.jsx)(`img`,{src:Qd,alt:``,"aria-hidden":!0,loading:`lazy`,width:1920,height:1024,className:`pointer-events-none absolute inset-0 h-full w-full object-cover`,style:{opacity:0.42}}),
-    (0,X.jsx)(`div`,{"aria-hidden":!0,className:`pointer-events-none absolute inset-0`,style:{background:`linear-gradient(180deg, #fdf8ef 0%, rgba(253,248,239,0.58) 28%, rgba(250,241,230,0.68) 70%, rgba(253,248,239,0.88) 100%)`}}),
-    (0,X.jsx)(`div`,{"aria-hidden":!0,style:{position:`absolute`,inset:0,opacity:0.55,pointerEvents:`none`},children:(0,X.jsx)(Cd,{count:5,travel:0.9})}),
-    (0,X.jsxs)(`div`,{className:`relative`,style:{zIndex:2,padding:`0 1.25rem`},children:[
+  return (0,X.jsxs)(`footer`,{className:`relative overflow-hidden`,style:{background:`#fdf8ef`,paddingTop:`1rem`,paddingBottom:`4.5rem`},children:[
+    (0,X.jsx)(`img`,{src:Qd,alt:``,"aria-hidden":!0,loading:`lazy`,width:1920,height:1024,className:`pointer-events-none absolute inset-0 h-full w-full object-cover`,style:{opacity:0.46}}),
+    (0,X.jsx)(`div`,{"aria-hidden":!0,className:`pointer-events-none absolute inset-0`,style:{background:`linear-gradient(180deg, #fdf8ef 0%, rgba(253,248,239,0.52) 26%, rgba(250,241,230,0.58) 72%, rgba(253,248,239,0.82) 100%)`}}),
+    (0,X.jsx)(`div`,{"aria-hidden":!0,style:{position:`absolute`,inset:0,opacity:0.65,pointerEvents:`none`},children:(0,X.jsx)(Cd,{count:6,travel:0.95})}),
+    (0,X.jsx)(lc,{children:wishes.map(w=>(0,X.jsxs)(Z.div,{className:`pointer-events-none absolute flex flex-col items-center text-center`,style:{bottom:`2.5rem`,left:`${w.left}%`,width:`10.5rem`,zIndex:10},initial:{y:0,opacity:0,scale:.75},animate:{y:-540,opacity:[0,1,1,0],scale:1},exit:{opacity:0},transition:{duration:7,ease:`easeOut`},children:[
+      (0,X.jsx)(`img`,{src:lanternSrc,alt:``,width:580,height:751,style:{width:`2.65rem`,height:`auto`,filter:`drop-shadow(0 0 18px rgba(201,166,107,0.7))`}}),
+      (0,X.jsx)(`span`,{className:`inv-serif`,style:{marginTop:`0.45rem`,fontSize:`0.95rem`,fontStyle:`italic`,color:`#4a2326`,textShadow:`0 1px 10px rgba(253,248,239,0.95)`},children:w.text})
+    ]},w.id))}),
+    (0,X.jsxs)(`div`,{className:`relative`,style:{zIndex:2,padding:`0 1.25rem`,textAlign:`center`},children:[
       (0,X.jsx)(`div`,{style:{display:`flex`,justifyContent:`center`,marginBottom:`1.5rem`},children:(0,X.jsx)(Z.img,{src:Yd,alt:`Illustration of the bride and groom looking up at rising lanterns`,loading:`lazy`,width:556,height:908,style:{width:`10.5rem`,height:`auto`},animate:{y:[0,-6,0]},transition:{duration:7,repeat:1/0,ease:`easeInOut`}})}),
       (0,X.jsx)($,{children:(0,X.jsxs)(`div`,{style:{maxWidth:`34rem`,margin:`0 auto`,padding:`2.25rem 1.5rem`,textAlign:`center`,borderRadius:`1.6rem`,background:`rgba(253,248,239,0.82)`,backdropFilter:`blur(10px)`,WebkitBackdropFilter:`blur(10px)`,border:`1px solid rgba(201,166,107,0.55)`,boxShadow:`0 18px 42px -26px rgba(58,37,32,0.22)`},children:[
         (0,X.jsx)(kd,{style:{width:`11rem`,marginBottom:`1.25rem`}}),
@@ -171,16 +219,18 @@ function nf(){
         (0,X.jsx)(`h2`,{className:`inv-script`,style:{marginTop:`0.75rem`,fontSize:`clamp(2.3rem, 8.5vw, 3.25rem)`,color:`#5c1a24`,lineHeight:1.2},children:cl.title}),
         (0,X.jsx)(`p`,{className:`inv-serif`,style:{marginTop:`0.95rem`,fontSize:`1.15rem`,lineHeight:1.65,fontStyle:`italic`,color:`#4a3028`,maxWidth:`27rem`,marginLeft:`auto`,marginRight:`auto`},children:cl.text})
       ]})}),
-      (0,X.jsx)($,{delay:0.08,children:(0,X.jsx)(`div`,{style:{maxWidth:`32rem`,margin:`2rem auto 0`,borderRadius:`9999px 9999px 1rem 1rem`,border:`1px solid #cbb28f`,padding:`0.42rem`,background:`rgba(250,243,230,0.92)`,boxShadow:`0 20px 44px -28px rgba(58,37,32,0.28)`},children:(0,X.jsxs)(`div`,{style:{borderRadius:`9999px 9999px 0.7rem 0.7rem`,border:`1px solid rgba(201,166,107,0.55)`,padding:`3.5rem 1.5rem 2.75rem`,textAlign:`center`},children:[
-        (0,X.jsxs)(`div`,{className:`flex items-center justify-center gap-3`,style:{marginBottom:`1.5rem`},children:[
-          (0,X.jsx)(`span`,{style:{height:`1px`,width:`3rem`,background:`#c4a265`}}),
-          (0,X.jsx)(`span`,{style:{width:`0.45rem`,height:`0.45rem`,border:`1px solid #b0853a`,transform:`rotate(45deg)`,display:`inline-block`}}),
-          (0,X.jsx)(`span`,{style:{height:`1px`,width:`3rem`,background:`#c4a265`}})
+      (0,X.jsx)($,{delay:0.08,children:(0,X.jsxs)(`div`,{style:{maxWidth:`32rem`,margin:`2.5rem auto 0`,padding:`0.5rem 0.75rem`,textAlign:`center`},children:[
+        (0,X.jsxs)(`div`,{className:`flex items-center justify-center gap-3`,style:{marginBottom:`1.35rem`},children:[
+          (0,X.jsx)(`span`,{style:{height:`1px`,width:`3.25rem`,background:`#b89150`}}),
+          (0,X.jsx)(`span`,{style:{width:`0.45rem`,height:`0.45rem`,border:`1px solid #a67a2e`,transform:`rotate(45deg)`,display:`inline-block`}}),
+          (0,X.jsx)(`span`,{style:{height:`1px`,width:`3.25rem`,background:`#b89150`}})
         ]}),
-        (0,X.jsx)(`p`,{className:`inv-serif`,style:{fontSize:`1.3rem`,color:`#4a3028`,lineHeight:1.45},children:cl.tagline}),
-        (0,X.jsx)(`p`,{className:`inv-script`,style:{marginTop:`1.25rem`,fontSize:`clamp(2.2rem, 8.2vw, 3.1rem)`,color:`#5c1a24`,lineHeight:1.25},children:cl.wish}),
-        (0,X.jsxs)(`p`,{className:`inv-script`,style:{marginTop:`1.4rem`,fontSize:`clamp(2.05rem, 7.2vw, 2.7rem)`,color:`#8f2430`},children:[o.couple.bride,(0,X.jsx)(`span`,{style:{color:`#b0853a`,margin:`0 0.45rem`,fontSize:`0.82em`},children:`&`}),o.couple.groom]})
-      ]})})})
+        (0,X.jsx)(`p`,{className:`inv-serif`,style:{fontSize:`1.35rem`,color:`#4a3028`,lineHeight:1.45,textShadow:`0 1px 14px rgba(253,248,239,0.9)`},children:cl.tagline}),
+        (0,X.jsx)(`p`,{className:`inv-script`,style:{marginTop:`1.15rem`,fontSize:`clamp(2.25rem, 8.5vw, 3.2rem)`,color:`#5c1a24`,lineHeight:1.25,textShadow:`0 1px 14px rgba(253,248,239,0.9)`},children:cl.wish}),
+        (0,X.jsxs)(`p`,{className:`inv-script`,style:{marginTop:`1.3rem`,fontSize:`clamp(2.1rem, 7.5vw, 2.75rem)`,color:`#8f2430`,textShadow:`0 1px 14px rgba(253,248,239,0.9)`},children:[o.couple.bride,(0,X.jsx)(`span`,{style:{color:`#a67a2e`,margin:`0 0.45rem`,fontSize:`0.82em`},children:`&`}),o.couple.groom]}),
+        (0,X.jsx)(Z.button,{type:`button`,onClick:()=>{let id=Date.now();setWishes(prev=>[...prev,{id,text:wishList[Math.floor(Math.random()*wishList.length)],left:14+Math.random()*58}]);setTimeout(()=>setWishes(prev=>prev.filter(x=>x.id!==id)),7e3)},whileHover:{scale:1.04},whileTap:{scale:.95},className:`font-sans uppercase`,style:{marginTop:`2.25rem`,padding:`0.8rem 1.85rem`,borderRadius:`9999px`,background:`rgba(253,248,239,0.9)`,backdropFilter:`blur(10px)`,WebkitBackdropFilter:`blur(10px)`,border:`1px solid #b89150`,color:`#5c1a24`,fontSize:`0.66rem`,fontWeight:600,letterSpacing:`0.26em`,boxShadow:`0 10px 28px -14px rgba(58,37,32,0.32)`,cursor:`pointer`},children:`Release a wish lantern`}),
+        (0,X.jsx)(`p`,{className:`font-sans uppercase`,style:{marginTop:`1.75rem`,fontSize:`0.62rem`,letterSpacing:`0.3em`,color:`#6e5044`},children:o.dateLabel})
+      ]})})
     ]})
   ]});
 }

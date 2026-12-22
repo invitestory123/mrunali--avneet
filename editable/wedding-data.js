@@ -34,14 +34,14 @@ window.WEDDING_DATA = {
   beautifulBeginning: {
     title: "A Beautiful Beginning",
     paragraphs: [
-      "With hearts full of gratitude and joy, we warmly invite you to join us as we celebrate the beginning of our beautiful journey together.",
-      "Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable evening of celebration in the beautiful city of Vadodara.",
-      "Your presence and blessings will make this special occasion even more meaningful.",
+      "With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the wedding of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.",
+      "Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable celebration in the beautiful city of Vadodara.",
+      "Your presence and blessings will make this special occasion even more meaningful to our family.",
     ],
   },
   dateISO: "2027-01-28T19:00:00+05:30",
   dateLabel: "28 & 29 January 2027",
-  timeLabel: "Sangeet · 7:00 PM | Baraat & Main Wedding · 4:30 PM",
+  timeLabel: "Sangeet · 7:00 PM | Hastmelap · 4:30 PM",
   venue: {
     name: "Laxmi Vilas Palace, Gate No. 3",
     address: "Vadodara, Gujarat",
@@ -59,7 +59,7 @@ window.WEDDING_DATA = {
       durationHours: 4,
     },
     {
-      title: "Baraat & Main Wedding",
+      title: "Hastmelap",
       dateISO: "2027-01-29T16:30:00+05:30",
       dateLabel: "Friday, 29 January 2027",
       timeLabel: "4:30 PM",
