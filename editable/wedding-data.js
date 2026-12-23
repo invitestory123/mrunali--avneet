@@ -41,7 +41,7 @@ window.WEDDING_DATA = {
   },
   dateISO: "2027-01-28T19:00:00+05:30",
   dateLabel: "28 & 29 January 2027",
-  timeLabel: "Sangeet · 7:00 PM | Hastmelap · 4:30 PM",
+  timeLabel: "Sangeet · 7:00 PM | Hastmelap · 5:30 PM",
   venue: {
     name: "Laxmi Vilas Palace, Gate No. 3",
     address: "Vadodara, Gujarat",
@@ -60,9 +60,9 @@ window.WEDDING_DATA = {
     },
     {
       title: "Hastmelap",
-      dateISO: "2027-01-29T16:30:00+05:30",
+      dateISO: "2027-01-29T17:30:00+05:30",
       dateLabel: "Friday, 29 January 2027",
-      timeLabel: "4:30 PM",
+      timeLabel: "5:30 PM",
       venue: "Laxmi Vilas Palace, Gate No. 3, Vadodara",
       mapsUrl: "https://maps.app.goo.gl/Hbvoeg6aRLytaiYG6?g_st=iw",
       durationHours: 5,

@@ -125,7 +125,7 @@ function Pd({onOpen:onOpen}){
     ]}),
     (0,X.jsx)($,{delay:0.06,children:(0,X.jsx)(Z.button,{type:`button`,onClick:()=>onOpen&&onOpen({src:Jd,alt:`Two joined hands, one painted with henna`}),whileHover:{y:-4},whileTap:{scale:.985},style:{display:`block`,width:`100%`,maxWidth:`22rem`,margin:`0 auto`,padding:`0.5rem`,borderRadius:`1.5rem`,background:`#ffffff`,border:`1px solid rgba(201,166,107,0.55)`,boxShadow:`0 16px 36px -22px rgba(58,37,32,0.28)`,cursor:`pointer`},children:(0,X.jsx)(`div`,{style:{overflow:`hidden`,borderRadius:`1.15rem`},children:(0,X.jsx)(`img`,{src:Jd,alt:`Two joined hands, one painted with henna`,loading:`lazy`,style:{width:`100%`,aspectRatio:`4 / 3`,objectFit:`cover`,display:`block`}})})})}),
     (0,X.jsxs)(`div`,{style:{display:`flex`,flexDirection:`column`,gap:`1.15rem`},children:[
-      (0,X.jsx)(PortraitCard,{src:Md,alt:`Watercolour portrait of Avneet Gulati in an ivory sherwani and turban`,name:e.groom.name,role:e.groom.role,flip:!0}),
+      (0,X.jsx)(PortraitCard,{src:Md,alt:`Watercolour portrait of Avneet Gulati in an ivory sherwani`,name:e.groom.name,role:e.groom.role,flip:!0}),
       (0,X.jsx)(FamilyBox,{heading:(f.groom&&f.groom.heading)||`Groom's Family`,parents:f.groom.parents,grandparents:f.groom.grandparents,brother:f.groom.brother,delay:0.08})
     ]})
   ]})})});
